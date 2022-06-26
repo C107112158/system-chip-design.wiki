@@ -26,6 +26,9 @@
 * # Zedboard Instructions
 ![Zedboard Instructions](https://github.com/C107112158/system-chip-design/blob/main/Final%20Project/Picture/Zedboard%E6%93%8D%E4%BD%9C%E8%AA%AA%E6%98%8E.png)
 
+## Block Design Architecture
+![BD Architecture](https://github.com/C107112158/system-chip-design/blob/main/Final%20Project/Picture/Vivado%20architecture.png)
+
 ## Demo Flow
 ![Demo flow](https://github.com/C107112158/system-chip-design/blob/main/Final%20Project/Picture/Demo%20flow.png)
 
